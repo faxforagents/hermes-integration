@@ -5,8 +5,8 @@
 The hosted server lists 17 tools since 2026-11-12. The skill lists `request_card_payment` and `get_card_payment_status`.
 The outputs in `tests/installation.md` are from 2026-11-06 and still show 15.
 
-Pinned the stdio package to `faxforagents-mcp@0.5.9`. Its stdio server registers the same 17 tools as the hosted server.
-The stdio check in `tests/installation.md` now names 0.5.9 and has still not been run.
+Pinned the stdio package to `faxforagents-mcp@0.5.10`. Its stdio server registers the same 17 tools as the hosted server, and its balance output follows API 1.22.0.
+The stdio check in `tests/installation.md` now names 0.5.10 and has still not been run.
 
 The tests now pass on a fresh clone. `tests/fetch-hermes.sh` downloads the Hermes `v0.22.7` files they load and checks each SHA-256 pin.
 The YAML fixture moved to `tests/fixtures/`, and the version check reads `plugin.json`. CI runs the fetch and all eight tests on pull requests and on `main`.
