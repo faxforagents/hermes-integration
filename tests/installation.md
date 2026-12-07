@@ -12,7 +12,7 @@ The two added tools are `request_card_payment` and `get_card_payment_status`. Th
 
 ## Environment
 
-- [x] Date: 2026-11-04 to 2026-11-06. Host: `work-horse`, Ubuntu 24.04.5 LTS, x86_64.
+- [x] Date: 2026-11-04 to 2026-11-06. Host: a Linux build machine, Ubuntu 24.04.5 LTS, x86_64.
 - [x] Hermes Agent v0.22.7 (2026.9.24), git install at commit `b200f5bc60e31588ba2cb60e288029c4a54ba5fa` (2026-11-03), installed with the official installer. Python 3.14.9 (Hermes's own interpreter), mcp SDK 2.3.0.
 - [x] Package: this repository at the `v0.1.1` release commit.
 - [ ] Node.js and npm versions for the portable path: the portable stdio server was not launched inside Hermes.
@@ -166,7 +166,7 @@ Cause: a Hermes bug, not the server. The callback listener's handler has no time
 The same login path (`_reauth_oauth_server`, what `hermes mcp login` calls) with that one line applied to `tools/mcp_oauth.py`, run through a small driver that adds DEBUG logging. The idle socket was held open for 400 seconds by a browser stand-in and the login completed 6 seconds after the redirect:
 
 ```
-Script started on 2026-11-06 02:23:34+02:00 [COMMAND="/home/ben/.hermes/installs/266f0c92e4ae0214/environments/6353008e0d6a429189cf32921542f427/venv/bin/python /tmp/claude-1000/-home-ben/f332b124-3794-4fa0-b1ce-f5f828f08ec6/scratchpad/hermes/repro_login.py /tmp/claude-1000/-home-ben/f332b124-3794-4fa0-b1ce-f5f828f08ec6/scratchpad/hermes/debug-9.log" <not executed on terminal>]
+Script started on 2026-11-06 02:23:34+02:00 [COMMAND="~/.hermes/installs/<install>/environments/<env>/venv/bin/python <scratch>/hermes/repro_login.py <scratch>/hermes/debug-9.log" <not executed on terminal>]
 
   Starting OAuth flow for 'faxforagents'...
 
