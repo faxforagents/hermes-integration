@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+The hosted server lists 18 tools since 2026-12-15. The skill names `get_fax_receipt`, the receipt of an ended fax as data, as step 6 and in the tool table.
+It quotes prices from `amount_usd`, says test credit can't be bought and names price card launch-v4 of 2026-11-27.
+Pinned the stdio package to `faxforagents-mcp@0.6.0`, which registers the same 18 tools.
+
 The hosted server lists 17 tools since 2026-11-12. The skill lists `request_card_payment` and `get_card_payment_status`.
 The outputs in `tests/installation.md` are from 2026-11-06 and still show 15.
 
