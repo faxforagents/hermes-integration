@@ -8,7 +8,7 @@ The manual checks below record what was run on a real Hermes 0.22.7 install.
 Unchecked items were not run.
 Authorization codes are masked in the outputs. Nothing else is edited apart from removed terminal colour codes.
 The outputs were recorded on 2026-11-06, when the hosted server listed 15 tools. It lists 18 since 2026-12-15.
-The two added tools are `request_card_payment` and `get_card_payment_status`. They were not run through Hermes.
+The three added tools are `request_card_payment`, `get_card_payment_status` and `get_fax_receipt`. They were not run through Hermes.
 
 ## Environment
 
